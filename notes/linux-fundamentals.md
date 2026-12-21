@@ -1,3 +1,21 @@
+# Linux temelleri
+
+## Hızlı bakış
+| Kategori | Komutlar |
+|---|---|
+| Kim / nerede | `whoami`, `pwd` |
+| Gezinme ve listeleme | `ls`, `ls -lh`, `cd` |
+| Dosya okuma ve inceleme | `cat`, `file`, `strings` |
+| Arama | `find`, `grep` |
+| Dosya işlemleri | `rm`, `chmod +x`, `./` |
+| Yönlendirme ve zincirleme | `>`, `>>`, `\|`, `&`, `&&` |
+| Ağ | `wget`, `curl`, `nc`, `ssh` |
+| Yardım ve kurtarma | `man`, `Ctrl + C`, `reset` |
+
+İzinler (`rwx`, `chmod 600`) ve `find -perm` için: [linux-permissions.md](linux-permissions.md)
+
+---
+
 ## whoami
 Güncel olarak konsola erişen oturumun kim olduğunu söyler
 ```bash

@@ -20,7 +20,17 @@ whoami && pwd      # ensar  /home/ensar → kurulum çalışıyor
 ```
 -rw-r--r-- 1 ensar ensar 12 Dec 21 10:37 sifre.txt
 ```
-İlk karakter dosya türünü gösterir: `-` normal dosya, `d` klasör. Kalan 9 karakter **3'erli** okunur:
+İlk karakter dosya türünü gösterir:
+
+| Karakter | Tür | Örnek |
+|---|---|---|
+| `-` | Normal dosya | `sifre.txt` |
+| `d` | Klasör (directory) | `/home/ensar` |
+| `l` | Kısayol (symlink), `->` ile hedefini gösterir | `sudo.service -> /dev/null` |
+| `s` | Socket: programların birbiriyle konuştuğu kapı | `/tmp/.X11-unix/X0` |
+| `c` | Karakter aygıtı (character device) | `/dev/null` |
+
+Kalan 9 karakter **3'erli** okunur:
 
 ```
 rw-   r--   r--

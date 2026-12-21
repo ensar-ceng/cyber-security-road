@@ -8,6 +8,10 @@ Siber güvenlik öğrenirken aldığım notlar ve çözdüğüm görevlerin writ
 - [Web temelleri](notes/web-basics.md)
 - [Binary exploitation temelleri](notes/binary-exploitation.md)
 - [Linux dosya izinleri ve yetki yükseltme](notes/linux-permissions.md) (WSL)
+- [Güvenlik araçları için Python](notes/python-for-security.md)
+
+## Projeler
+- [linux-auditor](https://github.com/ensar-ceng/linux-auditor): Linux'ta yetki yükseltmeye açık yanlış ayarları bulan denetçi (WSL'de geliştiriliyor)
 
 ## Writeup'lar
 ### picoCTF / CyLab Security Academy
